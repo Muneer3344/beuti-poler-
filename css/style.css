@@ -81,7 +81,9 @@ a { text-decoration: none; color: inherit; }
 
 .nav-menu {
     display: flex;
-    gap: 35px;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 .nav-menu a {
@@ -740,5 +742,91 @@ footer {
 
     .price-item span {
         font-size: 14px;
+    }
+}
+
+/* CUSTOMER REVIEWS SECTION */
+
+.reviews {
+    background: #35232a;
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.reviews-container {
+    max-width: 1100px;
+    margin: 55px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: #241319;
+    padding: 35px 25px;
+    border: 1px solid rgba(201, 166, 107, 0.25);
+    border-radius: 8px;
+    transition: 0.4s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-10px);
+    border-color: #c9a66b;
+}
+
+.stars {
+    color: #c9a66b;
+    font-size: 21px;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.review-card p {
+    color: #d0c1b8;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.review-card h3 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.review-card span {
+    color: #c9a66b;
+    font-size: 12px;
+}
+
+@media (max-width: 800px) {
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews {
+        padding: 75px 6%;
+    }
+}
+
+/* NAVIGATION DISPLAY FIX */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 22px;
+    }
+
+    .nav-book {
+        display: none;
     }
 }

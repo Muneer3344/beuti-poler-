@@ -26,12 +26,17 @@
 <nav class="navbar">
     <a href="#home" class="brand">MAISON <span>É.</span></a>
 
-    <div class="nav-menu">
+  <div class="nav-menu">
         <a href="#home">HOME</a>
         <a href="#about">OUR STORY</a>
         <a href="#services">SERVICES</a>
         <a href="#gallery">GALLERY</a>
+        <a href="#pricing">PRICING</a>
+        <a href="#reviews">REVIEWS</a>
     </div>
+
+    
+    
 
     <a href="#booking" class="nav-book">BOOK A VISIT</a>
 </nav>
@@ -215,8 +220,8 @@
 
 <section class="section booking" id="booking">
 
-<!-- PREMIUM PRICING SECTION -->
 
+<!-- PREMIUM PRICING SECTION -->
 <section class="section pricing" id="pricing">
 
     <div class="reveal">
@@ -281,6 +286,99 @@
         </a>
 
     </div>
+
+</section>
+
+
+<!-- CUSTOMER REVIEWS SECTION -->
+<section class="section reviews" id="reviews">
+
+    <div class="reveal">
+
+        <div class="section-tag">KIND WORDS</div>
+
+        <h2 class="heading">
+            The Beauty of<br>
+            <em>Being Loved.</em>
+        </h2>
+
+        <div class="reviews-container">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"An absolutely beautiful experience. The staff was professional and my hairstyle was perfect."</p>
+                <h3>Sarah Ahmed</h3>
+                <span>Hair Styling Client</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The atmosphere is so luxurious and relaxing. I loved my facial treatment. Highly recommended!"</p>
+                <h3>Ayesha Khan</h3>
+                <span>Facial Treatment Client</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"My makeup looked stunning. I will definitely visit again for my next special occasion."</p>
+                <h3>Hira Malik</h3>
+                <span>Makeup Client</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPOINTMENT BOOKING SECTION -->
+<section class="section booking" id="booking">
+
+    <div class="reveal">
+
+        <div class="section-tag">YOUR MOMENT BEGINS HERE</div>
+
+        <h2 class="heading">
+            Make time for<br>
+            <em>yourself.</em>
+        </h2>
+
+        <p>
+            Your next beauty experience is just one appointment away.
+        </p>
+
+        <form class="booking-form" id="bookingForm">
+
+            <input type="text" id="customerName"
+                placeholder="Your Full Name" required>
+
+            <input type="tel" id="customerPhone"
+                placeholder="Phone Number" required>
+
+            <select id="service" required>
+                <option value="">Select Your Service</option>
+                <option>Hair Styling</option>
+                <option>Facial Treatment</option>
+                <option>Makeup</option>
+                <option>Manicure & Pedicure</option>
+                <option>Hair Coloring</option>
+            </select>
+
+            <input type="date" id="appointmentDate" required>
+
+            <input type="time" id="appointmentTime" required>
+
+            <button type="submit" class="gold-btn">
+                BOOK YOUR APPOINTMENT
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
 
 </section>
 
